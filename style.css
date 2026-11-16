@@ -1,0 +1,85 @@
+html {
+    margin: 0;
+}
+
+body {
+  font-family: "Roboto", sans-serif;   
+  height: 100vh;
+  /* display: flex; */
+  margin: 0;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    display: flex;
+    gap: 16px;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    font-size: 22px;
+}
+
+header {
+    height: 400px;
+    background-color: darkslategray;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    padding: 20px 350px 120px;
+}
+
+img {
+    width: 600px;
+    height: 250px;
+}
+
+h1 {
+    margin: 0;
+    font-weight: 900;
+}
+
+h2 {
+    font-size: 52px;
+    margin-bottom: 0px;
+    font-weight: 900;
+    margin: 0;
+    margin-bottom: 10px;
+}
+
+p {
+    margin: 0;
+    margin-bottom: 12px;
+}
+
+button {
+    background-color: blueviolet;
+    color: white;
+    padding: 8px 22px;
+    font-weight: 900;
+    font-size: 18px;
+    border-radius: 8px;
+    border: none;
+    margin: 0;
+}
+
+.logo-and-nav {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 100px;
+}
+
+.header-signup {
+    display: flex;
+    justify-content: space-between;
+
+
+}
+
+.text-container {
+    flex-wrap: wrap;
+    width: 400px;
+}
