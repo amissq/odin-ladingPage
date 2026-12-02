@@ -5,7 +5,8 @@ html {
 body {
   font-family: "Roboto", sans-serif;   
   height: 100vh;
-  /* display: flex; */
+  display: flex;
+  flex-direction: column;
   margin: 0;
 }
 
@@ -102,6 +103,7 @@ header {
 }
 .card-section-title {
     font-size: 42px;
+    margin-bottom: 32px;
 }
 
 .card-list {
@@ -197,4 +199,15 @@ header {
     font-size: 18px;
     border-radius: 8px;
 
+}
+
+/* footer */
+
+footer {
+    padding: 30px;
+    background-color: #696969;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
