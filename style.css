@@ -32,17 +32,17 @@ header {
     padding: 20px 350px 120px;
 }
 
-img {
+.header-img {
     width: 600px;
     height: 250px;
 }
 
-h1 {
+.logo {
     margin: 0;
     font-weight: 900;
 }
 
-h2 {
+.header-heading {
     font-size: 52px;
     margin-bottom: 0px;
     font-weight: 900;
@@ -50,12 +50,12 @@ h2 {
     margin-bottom: 10px;
 }
 
-p {
+.header-text {
     margin: 0;
     margin-bottom: 12px;
 }
 
-button {
+.header-button {
     background-color: blueviolet;
     color: white;
     padding: 8px 22px;
